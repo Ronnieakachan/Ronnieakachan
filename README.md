@@ -26,13 +26,13 @@ ___________
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤA̲b̲o̲u̲t̲ ̲m̲e̲ㅤ.ᵎᵎ
  _______
 
-ㅤㅤㅤㅤ་༘࿐𝄢 ℋ𝚊𝚠𝚠𝚘 !! 𝒞𝚊𝚕𝚕 𝚖𝚎 𝚁𝚘𝚗𝚗𝚒𝚎/𝚁𝚘𝚗 . 𝙸𝚖 𝟷𝟾 𝚢.𝚘 ۪!𓈒 ຼ  <br/>
-  ㅤㅤㅤㅤㅤㅤㅤ. ℰ𝘴𝘵𝘫 . ʂσ1ɯ2ʂσ2ʂσ6 . . 𝘢𝘮𝘣𝘪𝘷𝘦𝘳𝘵 .  <br/> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. ᴄʜᴏʟᴇʀɪᴄ-ᴍᴇʟᴀɴᴄʜᴏʟɪᴄ . F.06.67 <br/>
+ㅤㅤㅤ་༘࿐𝄢 ℋ𝚊𝚠𝚠𝚘 !! 𝒞𝚊𝚕𝚕 𝚖𝚎 𝚁𝚘𝚗𝚗𝚒𝚎/𝚁𝚘𝚗 . 𝙸𝚖 𝟷𝟾 𝚢.𝚘 ۪!𓈒 ຼ  <br/>
+  ㅤㅤㅤㅤㅤㅤ. ℰ𝘴𝘵𝘫 . ʂσ1ɯ2ʂσ2ʂσ6 . . 𝘢𝘮𝘣𝘪𝘷𝘦𝘳𝘵 .  <br/> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. ᴄʜᴏʟᴇʀɪᴄ-ᴍᴇʟᴀɴᴄʜᴏʟɪᴄ . F.06.67 <br/>
   ㅤㅤㅤㅤ. ̲A̲̲r̲̲o̲̲m̲a̲̲n̲̲t̲̲i̲̲c̲ x Berrisexsual . vlfe . . es(t) . . ile . scoei . <br/>
  <br/>
  
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ <br/>
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤK̲i̲n̲n̲-̲l̲i̲s̲t̲ㅤ.ᵎᵎ
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤK̲i̲n̲n̲-̲l̲i̲s̲t̲ㅤ.ᵎᵎ
  _______
 ㅤㅤㅤㅤㅤㅤ𝓓essa . Sprout . Bobette n Looey - DW <br/>
 ㅤㅤㅤㅤㅤㅤㅤHyugo Sugimoto n Crowe - TKaTB <br/>
@@ -46,7 +46,7 @@ ___________
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ <br/>
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤD̲N̲I̲ㅤ.ᵎᵎ
  _______
-ㅤㅤㅤ ㅤㅤㅤㅤdarkshippers x proship . any -phile <br/> ㅤㅤㅤ  ㅤㅤ            homophobies x heterophobies . transphobies . <br/> ㅤㅤㅤ ㅤㅤㅤㅤㅤㅤex-partner x ex-friend's . base <br/>
+ㅤㅤㅤ ㅤㅤdarkshippers x proship . any -phile <br/> ㅤㅤㅤ  ㅤㅤ          homophobies x heterophobies . transphobies . <br/> ㅤㅤㅤ ㅤㅤㅤㅤex-partner x ex-friend's . base <br/>
  <br/>
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ <br/> <br/>
    <br/>
