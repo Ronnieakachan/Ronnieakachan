@@ -46,7 +46,7 @@ ___________
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ <br/>
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤD̲N̲I̲ㅤ.ᵎᵎ
  _______
-ㅤㅤㅤ ㅤㅤdarkshippers x proship . any -phile <br/> ㅤㅤㅤ  ㅤㅤ          homophobies x heterophobies . transphobies . <br/> ㅤㅤㅤ ㅤㅤㅤㅤex-partner x ex-friend's . base <br/>
+ㅤㅤㅤ ㅤㅤdarkshippers x proship . any -phile <br/> ㅤㅤㅤ  ㅤㅤ        homophobies x heterophobies . transphobies . <br/> ㅤㅤㅤ ㅤㅤㅤㅤex-partner x ex-friend's . base <br/>
  <br/>
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ <br/> <br/>
   <br/>
