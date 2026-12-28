@@ -3,7 +3,7 @@
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&size=25&pause=950&color=C9D3B8&center=true&multiline=true&width=600&height=250&lines=But+could+we+be+what+we're+meant+to+be%3F;I'm+just+about+to+beg+you+please%2C+and;Then+when+you+tell+your+friends%2C+you+can;Tell+them+what+you+saw+in+me%2C+and;Not+the+way+I+used+to+be;.+.+.;'Cause+there's+nobody+better+than+you.)](https://git.io/typing-svg) <br/>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
 <br/>
@@ -26,7 +26,7 @@ ___________
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤᵎᵎ.ㅤA̲b̲o̲u̲t̲ ̲m̲e̲ㅤ.ᵎᵎ
  _______
 
-ㅤㅤㅤㅤ་༘࿐𝄢 ℋ𝚊𝚠𝚠𝚘 !! 𝒞𝚊𝚕𝚕 𝚖𝚎 𝚁𝚘𝚗𝚗𝚒𝚎/𝚁𝚘𝚗 . 𝙸𝚖 𝟷𝟾 𝚢.𝚘 ۪!𓈒 ຼ ꒱꒱ <br/>
+ㅤㅤㅤㅤ་༘࿐𝄢 ℋ𝚊𝚠𝚠𝚘 !! 𝒞𝚊𝚕𝚕 𝚖𝚎 𝚁𝚘𝚗𝚗𝚒𝚎/𝚁𝚘𝚗 . 𝙸𝚖 𝟷𝟾 𝚢.𝚘 ۪!𓈒 ຼ  <br/>
   ㅤㅤㅤㅤㅤㅤㅤ. ℰ𝘴𝘵𝘫 . ʂσ1ɯ2ʂσ2ʂσ6 . . 𝘢𝘮𝘣𝘪𝘷𝘦𝘳𝘵 .  <br/> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. ᴄʜᴏʟᴇʀɪᴄ-ᴍᴇʟᴀɴᴄʜᴏʟɪᴄ . F.06.67 <br/>
   ㅤㅤㅤㅤ. ̲A̲̲r̲̲o̲̲m̲a̲̲n̲̲t̲̲i̲̲c̲ x Berrisexsual . vlfe . . es(t) . . ile . scoei . <br/>
  <br/>
