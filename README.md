@@ -3,7 +3,7 @@
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&size=25&pause=950&color=C9D3B8&center=true&multiline=true&width=600&height=250&lines=But+could+we+be+what+we're+meant+to+be%3F;I'm+just+about+to+beg+you+please%2C+and;Then+when+you+tell+your+friends%2C+you+can;Tell+them+what+you+saw+in+me%2C+and;Not+the+way+I+used+to+be;.+.+.;'Cause+there's+nobody+better+than+you.)](https://git.io/typing-svg) <br/>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
 <br/>
@@ -11,10 +11,10 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤ<br/>
  <img width="1200" height="120" alt="f22e4d70ba2268d61b41a680536cbd9f" src="https://github.com/user-attachments/assets/f1268bb2-c120-4ecc-addd-00454478b132" />
  <br/>
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ་༘࿐𝄢 ૮*ɦ ρℓร !! ω2เ ɳ เ αƒҡ เɳ ƶσɳε . <br/>
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. 𝐼’𝓂 𝑅𝐸𝒜𝐿 𝑔𝓁𝒶𝒹 𝓉𝑜 𝓂𝑒𝑒𝓉 𝓃𝑒𝓌 𝓅𝑒𝑜𝓅𝓁𝑒., 𝒹𝑜𝓃’𝓉 𝒷𝑒 𝒶𝒻𝓇𝒶𝒾𝒹 𝓉𝑜 𝒸𝑜𝓂𝑒 𝓊𝓅! <br/>
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝒍 ᴛʜɪɴᴋ... ɪ ᴍɪꜱꜱ ᴍʏ ᴡɪꜰᴇ 3: <br/>
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ. ru | eng . <br/>
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ་༘࿐𝄢 ૮*ɦ ρℓร !! ω2เ ɳ เ αƒҡ เɳ ƶσɳε . <br/>
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. 𝐼’𝓂 𝑅𝐸𝒜𝐿 𝑔𝓁𝒶𝒹 𝓉𝑜 𝓂𝑒𝑒𝓉 𝓃𝑒𝓌 𝓅𝑒𝑜𝓅𝓁𝑒., 𝒹𝑜𝓃’𝓉 𝒷𝑒 𝒶𝒻𝓇𝒶𝒾𝒹 𝓉𝑜 𝒸𝑜𝓂𝑒 𝓊𝓅! <br/>
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝒍 ᴛʜɪɴᴋ... ɪ ᴍɪꜱꜱ ᴍʏ ᴡɪꜰᴇ 3: <br/>
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤ. ru | eng . <br/>
  <br/>
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 ___________
