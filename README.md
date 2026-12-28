@@ -2,8 +2,8 @@
 <img width="3622" height="1750" alt="o" src="https://github.com/user-attachments/assets/ff4a5c9c-c04e-49b9-a209-c48311bbf3dd" /> <br/>
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&size=25&pause=950&color=C9D3B8&center=true&multiline=true&width=600&height=250&lines=But+could+we+be+what+we're+meant+to+be%3F;I'm+just+about+to+beg+you+please%2C+and;Then+when+you+tell+your+friends%2C+you+can;Tell+them+what+you+saw+in+me%2C+and;Not+the+way+I+used+to+be;.+.+.;'Cause+there's+nobody+better+than+you.)](https://git.io/typing-svg) <br/>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&size=25&pause=950&color=C9D3B8&center=true&multiline=true&width=600&height=250&lines=But+could+we+be+what+we're+meant+to+be%3F;I'm+just+about+to+beg+you+please%2C+and;Then+when+you+tell+your+friends%2C+you+can;Tell+them+what+you+saw+in+me%2C+and;Not+the+way+I+used+to+be;.+.+.;'Cause+there's+nobody+better+than+you.)](https://git.io/typing-svg) <br/>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ╰┈➤ 𝒢𝑜𝑜𝒹𝒷𝓎𝑒, 𝑀𝓎 𝒟𝒶𝓃𝒾𝓈𝒽 𝒮𝓌𝑒𝑒𝓉𝒽𝑒𝒶𝓇𝓉 𝒷𝓎 𝑀𝒾𝓉𝓈𝓀𝒾 . <br/>
 <br/>
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br/>
 <br/>
